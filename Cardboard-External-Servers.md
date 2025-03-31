@@ -1,5 +1,5 @@
-External Servers or Custom Servers are not fully supported by Cardboard
-But it is also a way to connect to a private chat room. If you use External Servers
-You are using them at your own Risk. We will try our best to Warn the user that they
-are using an External Server and there is a chance that there is Illegal Content on
-the server that WE don't support.
+# How To Use
+You can use External Servers by creating one in our batch file [Cardboard](https://github.com/hotshot-rgb/Cardboard.ss/releases/tag/1.0.0).
+
+# What can happen
+External Servers or Custom Servers are made by people NOT working with [Cardboard](https://github.com/hotshot-rgb/Cardboard.ss/releases/tag/1.0.0), so it's not supported by CRPos or Cardboard. There can be messages with Illegal Content or people saying 18+ things If you are under 18 and your in one of these chats all we can do is ask you to leave or delete the server.
